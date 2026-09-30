@@ -9,4 +9,15 @@
 
 ### Languages used in my GitHub repositories:
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=delaram-m&hide_progress=true&langs_count=15&theme=dark_github&size_weight=0&count_weight=1&hide_title=true)](https://github.com/stats-organization/github-stats-extended)
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=delaram-m&amp;hide_progress=true&amp;langs_count=15&amp;theme=dark_github&amp;size_weight=0&amp;count_weight=1&amp;hide_title=true"
+    />
+    <img
+      alt="Top languages"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=delaram-m&amp;hide_progress=true&amp;langs_count=15&amp;theme=light_github&amp;size_weight=0&amp;count_weight=1&amp;hide_title=true"
+    />
+  </picture>
+</a>
