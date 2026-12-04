@@ -21,3 +21,20 @@
     />
   </picture>
 </a>
+
+
+### Statistics of my GitHub contributions:
+
+
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api/?username=delaram-m&amp;hide_rank=true&amp;hide_title=true&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=false&amp;theme=dark_github"
+    />
+    <img
+      alt="My GitHub contributions' statistics"
+      src="https://github-stats-extended.vercel.app/api/?username=delaram-m&amp;hide_rank=true&amp;hide_title=true&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=false&amp;theme=light_github"
+    />
+  </picture>
+</a>
