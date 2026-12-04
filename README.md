@@ -7,6 +7,7 @@
 - 📫 Connect with me and message me on LinkedIn: [linkedin.com/in/delaram-m-](https://www.linkedin.com/in/delaram-m-/).
 - ✨ Check out my portfolio website: [delaram-m.lovable.app](https://delaram-m.lovable.app/).
 
+<br />
 
 <a href="https://github.com/stats-organization/github-stats-extended">
   <picture>
@@ -21,7 +22,8 @@
   </picture>
 </a>
 
-
+<br />
+<br />
 
 <a href="https://github.com/stats-organization/github-stats-extended">
   <picture>
